@@ -1,0 +1,5 @@
+tags:
+  # Requires the native Isar binary (libisar.dll / libisar.so / libisar.dylib)
+  # in the project root. Run with: flutter test --tags integration
+  integration:
+    description: Exercises real Isar persistence rather than mocks.
